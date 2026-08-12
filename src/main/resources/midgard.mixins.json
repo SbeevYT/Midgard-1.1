@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "midgard.refmap.json",
   "mixins": [
+    "BoatTypeMixin",
     "TreeFromStructureNBTFeatureMixin"
   ],
   "injectors": {
