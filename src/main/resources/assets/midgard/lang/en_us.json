@@ -169,5 +169,7 @@
   "item.midgard.maple_boat": "Maple Boat",
   "item.midgard.maple_chest_boat": "Maple Boat with Chest",
   "item.midgard.pine_boat": "Pine Boat",
-  "item.midgard.pine_chest_boat": "Pine Boat with Chest"
+  "item.midgard.pine_chest_boat": "Pine Boat with Chest",
+
+  "generator.midgard.example_african": "African (EXAMPLE ENTRY FOR SBEEV)"
 }
