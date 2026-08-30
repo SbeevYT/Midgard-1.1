@@ -52,8 +52,7 @@
         "midgard:acacia_trunk",
         "midgard:acacia_branch",
         "minecraft:acacia_log",
-        "minecraft:acacia_wood",
-        "minecraft:mangrove_leaves"
+        "minecraft:acacia_wood"
     ]
 }
 }

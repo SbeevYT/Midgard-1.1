@@ -46,8 +46,7 @@
       "minecraft:bamboo"
     ],
     "place_from_nbt": [
-        "minecraft:bamboo",
-        "minecraft:jungle_leaves"
+        "minecraft:bamboo"
     ]
 }
 }

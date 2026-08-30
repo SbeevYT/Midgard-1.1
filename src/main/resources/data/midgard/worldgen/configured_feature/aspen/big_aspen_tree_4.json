@@ -49,8 +49,7 @@
     "place_from_nbt": [
       "midgard:aspen_trunk",
       "midgard:rough_aspen_trunk",
-      "midgard:aspen_branch",
-      "midgard:aspen_leaves"
+      "midgard:aspen_branch"
     ]
 }
 }

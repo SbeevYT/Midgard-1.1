@@ -51,7 +51,6 @@
     "place_from_nbt": [
         "midgard:spruce_trunk",
         "midgard:spruce_branch",
-        "minecraft:spruce_leaves",
         "minecraft:spruce_wood",
         "minecraft:spruce_log"
     ]

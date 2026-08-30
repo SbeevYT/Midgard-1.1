@@ -57,8 +57,7 @@
         "midgard:oak_trunk",
         "midgard:oak_branch",
         "minecraft:oak_log",
-        "minecraft:oak_wood",
-        "minecraft:oak_leaves"
+        "minecraft:oak_wood"
     ]
 }
 }

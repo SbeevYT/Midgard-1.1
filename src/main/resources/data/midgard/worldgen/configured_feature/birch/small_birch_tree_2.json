@@ -56,7 +56,6 @@
     "place_from_nbt": [
         "midgard:birch_trunk",
         "midgard:birch_branch",
-        "minecraft:birch_leaves",
         "minecraft:birch_log",
         "minecraft:birch_wood",
         "minecraft:acacia_leaves"

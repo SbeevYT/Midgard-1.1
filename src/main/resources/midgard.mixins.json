@@ -6,7 +6,8 @@
   "refmap": "midgard.refmap.json",
   "mixins": [
     "BoatTypeMixin",
-    "TreeFromStructureNBTFeatureMixin"
+    "TreeFromStructureNBTFeatureMixin",
+    "LeavesBlockMixin"
   ],
   "injectors": {
     "defaultRequire": 1

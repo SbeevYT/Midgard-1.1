@@ -52,8 +52,7 @@
         "midgard:cherry_trunk",
         "midgard:cherry_branch",
         "minecraft:cherry_log",
-        "minecraft:cherry_wood",
-        "minecraft:cherry_leaves"
+        "minecraft:cherry_wood"
     ]
 }
 }

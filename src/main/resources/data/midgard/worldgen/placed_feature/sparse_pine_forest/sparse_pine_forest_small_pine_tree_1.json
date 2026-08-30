@@ -1,5 +1,5 @@
 {
-  "feature": "midgard:pine/small_pine_tree_1",
+  "feature": "midgard:dirt_pine/dirt_small_pine_tree_1",
   "placement": [
     {
       "type": "minecraft:count",
@@ -12,7 +12,7 @@
           },
           {
             "data": 0,
-            "weight": 20
+            "weight": 3
           }
         ]
       }
